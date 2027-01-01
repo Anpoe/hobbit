@@ -1780,6 +1780,7 @@ body.is-phone.hobbit-mobile-fullscreen.hobbit-home-navigation-hidden .mobile-nav
 body.is-phone.hobbit-mobile-fullscreen.hobbit-home-navigation:not(.hobbit-home-navigation-hidden) .mobile-navbar {
   opacity: 1 !important;
   transform: none !important;
+  translate: none !important;
   background: color-mix(in srgb, var(--hobbit-mobile-paper) 93%, white 7%) !important;
 }
 
